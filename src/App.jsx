@@ -5,7 +5,7 @@ import {
   MessageCircle, CheckCircle2, Sparkles, Globe, Send
 } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919548683698"; // Replace with your WhatsApp number: country code + number, no +
+const WHATSAPP_NUMBER = "919548683697"; // Replace with your WhatsApp number: country code + number, no +
 const EMAIL = "anujdhaliyan42@gmail.com";
 const GITHUB = "https://github.com/anujkumardhaliyan";
 const LINKEDIN = "https://www.linkedin.com/in/anuj-kumar-dhaliyan42"; // Replace with your LinkedIn profile URL
